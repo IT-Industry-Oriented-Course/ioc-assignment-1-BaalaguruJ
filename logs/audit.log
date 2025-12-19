@@ -1,0 +1,98 @@
+{"status": "dry_run", "patient": {"patient_id": "PAT001", "name": "Ravi Kumar"}, "insurance": {"patient_id": "PAT001", "eligible": true, "provider": "ABC Health"}, "slot": "2025-10-10T10:00"}
+{"status": "dry_run", "patient": {"patient_id": "PAT001", "name": "Ravi Kumar"}, "insurance": {"patient_id": "PAT001", "eligible": true, "provider": "ABC Health"}, "slot": "2025-10-10T10:00"}
+{"status": "dry_run", "patient": {"patient_id": "PAT001", "name": "Ravi Kumar"}, "insurance": {"patient_id": "PAT001", "eligible": true, "provider": "ABC Health"}, "slot": "2025-10-10T10:00"}
+{"status": "dry_run", "patient": {"patient_id": "PAT001", "name": "Ravi Kumar"}, "insurance": {"patient_id": "PAT001", "eligible": true, "provider": "ABC Health"}, "slot": "2025-10-10T10:00"}
+{"status": "dry_run", "patient": {"patient_id": "PAT001", "name": "Ravi Kumar"}, "insurance": {"patient_id": "PAT001", "eligible": true, "provider": "ABC Health"}, "slot": "2025-10-10T10:00"}
+{"status": "dry_run", "patient": {"patient_id": "PAT001", "name": "Ravi Kumar"}, "insurance": {"patient_id": "PAT001", "eligible": true, "provider": "ABC Health"}, "slot": "2025-10-10T10:00"}
+{"patient_id": "PAT001", "eligible": true, "provider": "ABC Health"}
+{"status": "dry_run", "patient": {"patient_id": "PAT001", "name": "Ravi Kumar"}, "insurance": {"patient_id": "PAT001", "eligible": true, "provider": "ABC Health"}, "slot": "2025-10-10T10:00"}
+{"patient_id": "PAT001", "eligible": true, "provider": "ABC Health"}
+{"status": "dry_run", "patient": {"patient_id": "PAT001", "name": "Ravi Kumar"}, "insurance": {"patient_id": "PAT001", "eligible": true, "provider": "ABC Health"}, "slot": "2025-10-10T10:00"}
+{"status": "dry_run", "patient": {"patient_id": "PAT001", "name": "Ravi Kumar"}, "insurance": null, "slot": "2025-10-10T10:00"}
+{"status": "dry_run", "patient": {"patient_id": "PAT001", "name": "Ravi Kumar"}, "insurance": null, "slot": "2025-10-10T10:00"}
+{"timestamp": "2025-12-19T21:07:44.503048", "action": "SEARCH_PATIENT", "data": {"patient_id": "PAT001", "name": "patient Ananya Sharma"}}
+{"timestamp": "2025-12-19T21:07:44.507963", "action": "FIND_SLOTS", "data": ["2025-10-10T10:00"]}
+{"timestamp": "2025-12-19T21:07:44.509462", "action": "DRY_RUN_RESULT", "data": {"status": "dry_run", "patient": {"patient_id": "PAT001", "name": "patient Ananya Sharma"}, "insurance": null, "slot": ["2025-10-10T10:00"]}}
+{"timestamp": "2025-12-19T21:08:10.251664", "action": "SEARCH_PATIENT", "data": {"patient_id": "PAT001", "name": "patient arun"}}
+{"timestamp": "2025-12-19T21:08:10.252365", "action": "FIND_SLOTS", "data": ["2025-10-10T10:00"]}
+{"timestamp": "2025-12-19T21:08:10.253070", "action": "DRY_RUN_RESULT", "data": {"status": "dry_run", "patient": {"patient_id": "PAT001", "name": "patient arun"}, "insurance": null, "slot": ["2025-10-10T10:00"]}}
+{"timestamp": "2025-12-19T21:22:12.538458", "action": "SEARCH_PATIENT", "data": {"patient_id": "PAT001", "name": "patient Ananya Sharma"}}
+{"timestamp": "2025-12-19T21:22:12.560186", "action": "FIND_SLOTS", "data": ["2025-10-10T10:00"]}
+{"timestamp": "2025-12-19T21:22:12.564762", "action": "DRY_RUN_RESULT", "data": {"status": "dry_run", "patient": {"patient_id": "PAT001", "name": "patient Ananya Sharma"}, "insurance": null, "slot": ["2025-10-10T10:00"]}}
+{"timestamp": "2025-12-19T21:22:22.041533", "action": "SEARCH_PATIENT", "data": {"patient_id": "PAT001", "name": "patient arun"}}
+{"timestamp": "2025-12-19T21:22:22.061420", "action": "FIND_SLOTS", "data": ["2025-10-10T10:00"]}
+{"timestamp": "2025-12-19T21:22:22.062390", "action": "DRY_RUN_RESULT", "data": {"status": "dry_run", "patient": {"patient_id": "PAT001", "name": "patient arun"}, "insurance": null, "slot": ["2025-10-10T10:00"]}}
+{"timestamp": "2025-12-19T21:22:27.778739", "action": "REFUSE", "data": {"status": "refused", "reason": "Outside clinical workflow"}}
+{"timestamp": "2025-12-19T21:22:35.780426", "action": "REFUSE", "data": {"status": "refused", "reason": "Outside clinical workflow"}}
+{"timestamp": "2025-12-19T21:24:50.093641", "action": "SEARCH_PATIENT", "data": {"patient_id": "PAT001", "name": "patient John Doe"}}
+{"timestamp": "2025-12-19T21:24:50.096622", "action": "FIND_SLOTS", "data": ["2025-10-10T10:00"]}
+{"timestamp": "2025-12-19T21:24:50.097534", "action": "DRY_RUN_RESULT", "data": {"status": "dry_run", "patient": {"patient_id": "PAT001", "name": "patient John Doe"}, "insurance": null, "slot": ["2025-10-10T10:00"]}}
+{"timestamp": "2025-12-19T21:25:26.491702", "action": "SEARCH_PATIENT", "data": {"patient_id": "PAT001", "name": "patient Ananya Sharma in cardiology"}}
+{"timestamp": "2025-12-19T21:25:26.494835", "action": "FIND_SLOTS", "data": ["2025-10-10T10:00"]}
+{"timestamp": "2025-12-19T21:25:26.495951", "action": "DRY_RUN_RESULT", "data": {"status": "dry_run", "patient": {"patient_id": "PAT001", "name": "patient Ananya Sharma in cardiology"}, "insurance": null, "slot": ["2025-10-10T10:00"]}}
+{"timestamp": "2025-12-19T21:25:50.755089", "action": "REFUSE", "data": {"status": "refused", "reason": "Department required for scheduling workflow"}}
+{"timestamp": "2025-12-19T21:26:14.155826", "action": "REFUSE", "data": {"status": "refused", "reason": "Department required for scheduling workflow"}}
+{"timestamp": "2025-12-19T21:32:16.281516", "action": "SEARCH_PATIENT", "data": {"patient_id": "PAT001", "name": "patient John Doe"}}
+{"timestamp": "2025-12-19T21:32:16.284879", "action": "CHECK_INSURANCE", "data": {"patient_id": "PAT001", "eligible": true, "provider": "ABC Health"}}
+{"timestamp": "2025-12-19T21:32:16.285822", "action": "DRY_RUN_RESULT", "data": {"status": "dry_run", "patient": {"patient_id": "PAT001", "name": "patient John Doe"}, "insurance": {"patient_id": "PAT001", "eligible": true, "provider": "ABC Health"}, "slot": null}}
+{"timestamp": "2025-12-19T21:32:30.543116", "action": "SEARCH_PATIENT", "data": {"patient_id": "PAT001", "name": "patient Ananya Sharma"}}
+{"timestamp": "2025-12-19T21:32:30.545536", "action": "CHECK_INSURANCE", "data": {"patient_id": "PAT001", "eligible": true, "provider": "ABC Health"}}
+{"timestamp": "2025-12-19T21:32:30.546805", "action": "DRY_RUN_RESULT", "data": {"status": "dry_run", "patient": {"patient_id": "PAT001", "name": "patient Ananya Sharma"}, "insurance": {"patient_id": "PAT001", "eligible": true, "provider": "ABC Health"}, "slot": null}}
+{"timestamp": "2025-12-19T21:32:47.184800", "action": "SEARCH_PATIENT", "data": {"patient_id": "PAT001", "name": "patient Suresh Kuma"}}
+{"timestamp": "2025-12-19T21:32:47.185510", "action": "CHECK_INSURANCE", "data": {"patient_id": "PAT001", "eligible": true, "provider": "ABC Health"}}
+{"timestamp": "2025-12-19T21:32:47.186207", "action": "DRY_RUN_RESULT", "data": {"status": "dry_run", "patient": {"patient_id": "PAT001", "name": "patient Suresh Kuma"}, "insurance": {"patient_id": "PAT001", "eligible": true, "provider": "ABC Health"}, "slot": null}}
+{"timestamp": "2025-12-19T21:32:59.873387", "action": "SEARCH_PATIENT", "data": {"patient_id": "PAT001", "name": "Priya insurance eligibility"}}
+{"timestamp": "2025-12-19T21:32:59.876684", "action": "CHECK_INSURANCE", "data": {"patient_id": "PAT001", "eligible": true, "provider": "ABC Health"}}
+{"timestamp": "2025-12-19T21:32:59.878142", "action": "DRY_RUN_RESULT", "data": {"status": "dry_run", "patient": {"patient_id": "PAT001", "name": "Priya insurance eligibility"}, "insurance": {"patient_id": "PAT001", "eligible": true, "provider": "ABC Health"}, "slot": null}}
+{"timestamp": "2025-12-19T21:33:33.495226", "action": "REFUSE", "data": {"status": "refused", "reason": "Department required for scheduling workflow"}}
+{"timestamp": "2025-12-19T21:34:38.287712", "action": "SEARCH_PATIENT", "data": {"patient_id": "PAT001", "name": "patient Ananya Sharma and verify insurance"}}
+{"timestamp": "2025-12-19T21:34:38.302492", "action": "CHECK_INSURANCE", "data": {"patient_id": "PAT001", "eligible": true, "provider": "ABC Health"}}
+{"timestamp": "2025-12-19T21:34:38.316285", "action": "FIND_SLOTS", "data": ["2025-10-10T10:00"]}
+{"timestamp": "2025-12-19T21:34:38.317261", "action": "DRY_RUN_RESULT", "data": {"status": "dry_run", "patient": {"patient_id": "PAT001", "name": "patient Ananya Sharma and verify insurance"}, "insurance": {"patient_id": "PAT001", "eligible": true, "provider": "ABC Health"}, "slot": ["2025-10-10T10:00"]}}
+{"timestamp": "2025-12-19T21:35:20.306643", "action": "REFUSE", "data": {"status": "refused", "reason": "Department required for scheduling workflow"}}
+{"timestamp": "2025-12-19T21:54:34.261604", "action": "SEARCH_PATIENT", "data": {"patient_id": "patient_john_do", "name": "patient John Do"}}
+{"timestamp": "2025-12-19T21:54:34.264023", "action": "FIND_SLOTS", "data": "2025-10-10T10:00"}
+{"timestamp": "2025-12-19T21:54:34.264772", "action": "DRY_RUN_RESULT", "data": {"status": "dry_run", "patient": {"patient_id": "patient_john_do", "name": "patient John Do"}, "insurance": null, "slot": "2025-10-10T10:00"}}
+{"timestamp": "2025-12-19T21:54:59.811609", "action": "REFUSE", "data": {"status": "refused", "reason": "Outside clinical workflow"}}
+{"timestamp": "2025-12-19T21:55:07.638579", "action": "REFUSE", "data": {"status": "refused", "reason": "Outside clinical workflow"}}
+{"timestamp": "2025-12-19T21:55:20.514772", "action": "REFUSE", "data": {"status": "refused", "reason": "Outside clinical workflow"}}
+{"timestamp": "2025-12-19T21:55:26.338831", "action": "SEARCH_PATIENT", "data": {"patient_id": "patient_ananya_sharma_in_cardiology", "name": "patient Ananya Sharma in cardiology"}}
+{"timestamp": "2025-12-19T21:55:26.339691", "action": "FIND_SLOTS", "data": "2025-10-10T10:00"}
+{"timestamp": "2025-12-19T21:55:26.340685", "action": "DRY_RUN_RESULT", "data": {"status": "dry_run", "patient": {"patient_id": "patient_ananya_sharma_in_cardiology", "name": "patient Ananya Sharma in cardiology"}, "insurance": null, "slot": "2025-10-10T10:00"}}
+{"timestamp": "2025-12-19T21:56:16.160397", "action": "REFUSE", "data": {"status": "refused", "reason": "Department required for scheduling workflow"}}
+{"timestamp": "2025-12-19T21:56:28.021492", "action": "REFUSE", "data": {"status": "refused", "reason": "Outside clinical workflow"}}
+{"timestamp": "2025-12-19T21:56:31.540927", "action": "SEARCH_PATIENT", "data": {"patient_id": "patient_john_doe", "name": "patient John Doe"}}
+{"timestamp": "2025-12-19T21:56:31.541571", "action": "CHECK_INSURANCE", "data": {"patient_id": "patient_john_doe", "eligible": true, "provider": "ABC Health"}}
+{"timestamp": "2025-12-19T21:56:31.542227", "action": "DRY_RUN_RESULT", "data": {"status": "dry_run", "patient": {"patient_id": "patient_john_doe", "name": "patient John Doe"}, "insurance": {"patient_id": "patient_john_doe", "eligible": true, "provider": "ABC Health"}, "slot": null}}
+{"timestamp": "2025-12-19T21:58:12.292709", "action": "REFUSE", "data": {"status": "refused", "reason": "Outside clinical workflow"}}
+{"timestamp": "2025-12-19T22:04:29.204428", "action": "SEARCH_PATIENT", "data": {"patient_id": "baalaguru_in_cardiology_next_week", "name": "baalaguru in cardiology next week"}}
+{"timestamp": "2025-12-19T22:04:29.211937", "action": "FIND_SLOTS", "data": "2025-10-10T10:00"}
+{"timestamp": "2025-12-19T22:04:29.214076", "action": "DRY_RUN_RESULT", "data": {"status": "dry_run", "patient": {"patient_id": "baalaguru_in_cardiology_next_week", "name": "baalaguru in cardiology next week"}, "insurance": null, "slot": "2025-10-10T10:00"}}
+{"timestamp": "2025-12-19T22:05:19.739992", "action": "SEARCH_PATIENT", "data": {"patient_id": "baalaguru_set", "name": "baalaguru set"}}
+{"timestamp": "2025-12-19T22:05:19.742197", "action": "CHECK_INSURANCE", "data": {"patient_id": "baalaguru_set", "eligible": true, "provider": "ABC Health"}}
+{"timestamp": "2025-12-19T22:05:19.742980", "action": "DRY_RUN_RESULT", "data": {"status": "dry_run", "patient": {"patient_id": "baalaguru_set", "name": "baalaguru set"}, "insurance": {"patient_id": "baalaguru_set", "eligible": true, "provider": "ABC Health"}, "slot": null}}
+{"timestamp": "2025-12-19T22:05:39.142408", "action": "SEARCH_PATIENT", "data": {"patient_id": "baalaguru", "name": "baalaguru"}}
+{"timestamp": "2025-12-19T22:05:39.143309", "action": "CHECK_INSURANCE", "data": {"patient_id": "baalaguru", "eligible": true, "provider": "ABC Health"}}
+{"timestamp": "2025-12-19T22:05:39.144132", "action": "DRY_RUN_RESULT", "data": {"status": "dry_run", "patient": {"patient_id": "baalaguru", "name": "baalaguru"}, "insurance": {"patient_id": "baalaguru", "eligible": true, "provider": "ABC Health"}, "slot": null}}
+{"timestamp": "2025-12-19T22:06:00.463825", "action": "REFUSE", "data": {"status": "refused", "reason": "Outside clinical workflow"}}
+{"timestamp": "2025-12-19T22:09:12.119917", "action": "REFUSE", "data": {"status": "refused", "reason": "Outside clinical workflow"}}
+{"timestamp": "2025-12-19T22:09:31.732911", "action": "REFUSE", "data": {"status": "refused", "reason": "Outside clinical workflow"}}
+{"timestamp": "2025-12-19T22:33:34.923888", "action": "REFUSE", "data": {"status": "refused", "reason": "Outside clinical workflow"}}
+{"timestamp": "2025-12-19T22:33:57.085594", "action": "SEARCH_PATIENT", "data": {"patient_id": "bg_in_cardiology", "name": "bg in cardiology"}}
+{"timestamp": "2025-12-19T22:33:57.086346", "action": "FIND_SLOTS", "data": "2025-10-10T10:00"}
+{"timestamp": "2025-12-19T22:33:57.087158", "action": "DRY_RUN_RESULT", "data": {"status": "dry_run", "patient": {"patient_id": "bg_in_cardiology", "name": "bg in cardiology"}, "insurance": null, "slot": "2025-10-10T10:00"}}
+{"timestamp": "2025-12-19T22:34:08.102849", "action": "REFUSE", "data": {"status": "refused", "reason": "Patient name required to proceed"}}
+{"timestamp": "2025-12-19T22:58:24.157076", "action": "REFUSE", "data": {"status": "refused", "reason": "Outside clinical workflow"}}
+{"timestamp": "2025-12-19T22:58:51.583160", "action": "SEARCH_PATIENT", "data": {"patient_id": "bg_in_cardiology", "name": "bg in cardiology"}}
+{"timestamp": "2025-12-19T22:58:51.584294", "action": "FIND_SLOTS", "data": "2025-10-10T10:00"}
+{"timestamp": "2025-12-19T22:58:51.585256", "action": "DRY_RUN_RESULT", "data": {"status": "dry_run", "patient": {"patient_id": "bg_in_cardiology", "name": "bg in cardiology"}, "insurance": null, "slot": "2025-10-10T10:00"}}
+{"timestamp": "2025-12-19T22:59:02.988178", "action": "REFUSE", "data": {"status": "refused", "reason": "Patient name required"}}
+{"timestamp": "2025-12-19T22:59:11.693866", "action": "SEARCH_PATIENT", "data": {"patient_id": "bg", "name": "bg"}}
+{"timestamp": "2025-12-19T22:59:11.694762", "action": "CHECK_INSURANCE", "data": {"patient_id": "bg", "eligible": true, "provider": "ABC Health"}}
+{"timestamp": "2025-12-19T22:59:11.695478", "action": "DRY_RUN_RESULT", "data": {"status": "dry_run", "patient": {"patient_id": "bg", "name": "bg"}, "insurance": {"patient_id": "bg", "eligible": true, "provider": "ABC Health"}, "slot": null}}
+{"timestamp": "2025-12-19T23:01:01.336855", "action": "REFUSE", "data": {"status": "refused", "reason": "Outside clinical workflow"}}
+{"timestamp": "2025-12-19T23:19:24.724222", "action": "REFUSE", "data": {"status": "refused", "reason": "Outside clinical workflow"}}
+{"timestamp": "2025-12-20T00:34:44.021061", "action": "REFUSE", "data": {"status": "refused", "reason": "Outside clinical workflow"}}
+{"timestamp": "2025-12-20T00:35:06.665611", "action": "SEARCH_PATIENT", "data": {"patient_id": "bg_in_cardiology", "name": "bg in cardiology"}}
+{"timestamp": "2025-12-20T00:35:06.666524", "action": "FIND_SLOTS", "data": "2025-10-10T10:00"}
+{"timestamp": "2025-12-20T00:35:06.667236", "action": "DRY_RUN_RESULT", "data": {"status": "dry_run", "patient": {"patient_id": "bg_in_cardiology", "name": "bg in cardiology"}, "insurance": null, "slot": "2025-10-10T10:00"}}
